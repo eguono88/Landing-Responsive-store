@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: #fff;
+    box-shadow: 0 2px 5px;
+    rgba(0,0,0,0.1)
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.cta-btn {
+    background: #ff6600;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    background: url('https://via.placeholder.com/1200x500') center/cover no-repeat;)
+    color: #fff;
+    text-align: center;
+    padding: 5rem 2rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 1rem;
+    background: #ff6600;
+    padding: 0.75rem 1.5rem;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+/* Products */
+.products {
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+    }
+
+    .product-card {
+        border: 1px solid #eee;
+        border-radius: 10px;
+        background: #fff;
+        transition: transform 0.3s;
+    }
+
+    .product-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .product-card img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    /* About Section */
+    .about {
+        display: flex;
+        align-items: center;
+        padding: 3rem 2rem;
+        gap: 2rem;
+        flex-wrap: wrap;
+    }
+
+    .about img {
+        width: 100%;
+        max-width: 400px;
+        border-radius: 10px;
+    }
+
+    .about-btn {
+        display: inline-block;
+        margin-top: 1rem;
+        padding: 0.6rem 1.2rem;
+        background: #ff6600;
+        color: #fff;
+        border-radius: 20px;
+        text-decoration: none;
+    }
+
+    /* Newsletter */
+    .newsletter {
+        text-align: center;
+        padding: 3rem 2rem;
+        background: #f4f4f4;
+    }
+
+    .newsletter form {
+        margin-top: 1rem;
+        display: flex;
+        justify-content: center;
+        gap: 0.5rem;
+        flex-wrap: wrap;
+    }
+
+    .newsletter input {
+        padding: 0.6rem;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    .newsletter button {
+        padding: 0.6rem 1rem;
+        background: #ff6600;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    /* Footer */
+    footer {
+        text-align: center;
+        padding: 2rem;
+        background: #222;
+        color: #fff;
+    }
+
+    footer .socials a {
+        color: #ff6600;
+        margin: 0 0.3rem;
+        text-decoration: none;
+    }
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+    .nav-links {
+        flex-direction: column;
+        margin-top: 1rem;
+    }
+}
